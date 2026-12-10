@@ -1,6 +1,6 @@
 # Hi there! I'm Harsh Verma👋
 
-### 👨‍💻 B.Tech Computer Science Student @ GLA University (3rd Year)
+### 👨‍💻 B.Tech Computer Science Student @ GLA University (4th Year)
 
 I am an aspiring software engineer passionate about building impactful technology. I spend my time solving algorithmic challenges, building web applications, and exploring new frameworks. I believe in continuous learning and contributing to the developer community.
 
